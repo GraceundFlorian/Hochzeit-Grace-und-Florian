@@ -551,6 +551,8 @@ footer.has-bg{--img:url("data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBD
 }
 @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(-5px)}}
 
+.eb-2{white-space:nowrap}
+@media (max-width:600px){.eb-sep{display:none}.eb-2{display:block;margin-top:6px}}
 /* Sprachumschalter */
 .lang-switch{position:fixed;top:18px;right:18px;z-index:30;display:flex;align-items:center;gap:8px;
   padding:9px 16px;background:rgba(250,248,245,.88);border:1px solid rgba(194,164,100,.7);
@@ -663,7 +665,7 @@ footer .monogram{font-family:'Italiana',serif}
       <svg class="corner br"><use href="#corner"/></svg>
 
       <svg class="sprig reveal" aria-hidden="true"><use href="#sprig"/></svg>
-      <p class="eyebrow reveal d1">Save the Date &nbsp;–&nbsp; Wedding</p>
+      <p class="eyebrow reveal d1">Save the Date<span class="eb-sep"> &nbsp;–&nbsp; </span><span class="eb-2">Wedding</span></p>
 
       <h1 class="h-display names reveal d2">
         <span data-bind="name1">Grace</span>
